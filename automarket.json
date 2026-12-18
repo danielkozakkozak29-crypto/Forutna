@@ -2,11 +2,11 @@
     "1.21.8":  {
                    "version":  "2.0.0",
                    "url":  "https://raw.githubusercontent.com/danielkozakkozak29-crypto/Forutna/main/automarket-1.21.8.jar",
-                   "sha256":  "d74b849c9289822a249b202850bb0ac11f542abcca71f168a491d25d546d02d6"
+                   "sha256":  "a7a7e99c7ed7b6578336ff6b89af64db50466ad56721b8b9e2be0e07a3d0d071"
                },
     "1.21.4":  {
                    "version":  "2.0.0",
                    "url":  "https://raw.githubusercontent.com/danielkozakkozak29-crypto/Forutna/main/automarket-1.21.4.jar",
-                   "sha256":  "134486d8c356782b7b2a0d188c58055acd407495ed6a9d8593bdf63627d0524d"
+                   "sha256":  "2b27b99c4e02997c12b2b3aec01cb4ec554b1077b2ca604c18a210968092e8fd"
                }
 }
